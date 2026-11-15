@@ -5,7 +5,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Axiom Zeta Innovations — Open-source AI systems you can own",
   description:
-    "Axiom Zeta Innovations is an open source for profit company building operator-owned AI: AI Change Radar, Sentinel, and Quadra-Seer. The code is public and open-licensed; we make money from hosted versions, support, premium tiers, consulting, and donations — never for the code itself.",
+    "Axiom Zeta Innovations is an open source for profit company building operator-owned AI: AI Change Radar, Sentinel, and Quadra-Seer. The code is public and open-licensed; we make money from hosted versions, support, premium tiers, and consulting — never for the code itself.",
   metadataBase: new URL("https://axiomzeta-innovations.com"),
   openGraph: {
     title: "Axiom Zeta Innovations — Open-source AI systems you can own",
@@ -37,7 +37,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <a href="https://www.aichangeradar.com" target="_blank" rel="noreferrer">AI Change Radar</a>
                 <a href="https://github.com/axiomzeta" target="_blank" rel="noreferrer">GitHub</a>
                 <a href="https://axiomzetainnovations.com" target="_blank" rel="noreferrer">Official LLC</a>
-                <Link href="/#principles">Donate</Link>
               </nav>
               <Link href="/#sentinel" className="cta-button">
                 Get Sentinel →

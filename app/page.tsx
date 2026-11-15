@@ -1,13 +1,6 @@
 import Link from "next/link";
 
 const RADAR_URL = "https://www.aichangeradar.com";
-// Live Stripe donation payment links — open-science support tiers (created 2026-11-12, verified live 2026-11-13)
-const DONATE_TIERS = [
-  { label: "Friend — $5/mo", url: "https://buy.stripe.com/4gM00l2Sc1gzf6S2OJ18c0u" },
-  { label: "Patron — $25/mo", url: "https://buy.stripe.com/5kQ5kF3WgcZhaQCahb18c0v" },
-  { label: "Sponsor — $100/mo", url: "https://buy.stripe.com/14A8wR1O8cZh8Iu2OJ18c0w" },
-  { label: "One-time gift", url: "https://buy.stripe.com/bJe8wR50kaR9gaW0GB18c0x" },
-];
 // Live Calendly consultation scheduling link (connected 2026-10-10)
 const CONSULT_URL = "https://calendly.com/anthony-castro-axiomzetainnovations-hwr2/30min";
 // Service offerings — Stripe payment links (created 2026-10-10)
@@ -541,25 +534,6 @@ export default function HomePage() {
                 than over-promise in marketing.
               </p>
             </article>
-          </div>
-          <div className="card" style={{ marginTop: 28, textAlign: "center" }}>
-            <span className="mini-tag gold">Support the work</span>
-            <h3 style={{ margin: "12px 0 8px" }}>Fund independent, open-source AI</h3>
-            <p style={{ maxWidth: 560, margin: "0 auto 18px" }}>
-              Donations go directly to building and maintaining Axiom Zeta&apos;s open-source
-              systems — no investors, no ads, no data selling. Every contribution keeps
-              the code public and the lights on.
-            </p>
-            <div style={{ display: "flex", gap: 10, flexWrap: "wrap", justifyContent: "center" }}>
-              {DONATE_TIERS.map((tier) => (
-                <a key={tier.label} href={tier.url} target="_blank" rel="noreferrer" className="button-gold">
-                  {`${tier.label} →`}
-                </a>
-              ))}
-            </div>
-            <p style={{ marginTop: 12, fontSize: "0.85rem", opacity: 0.7 }}>
-              Axiom Zeta Innovations is an LLC, not a 501(c)(3) — contributions support the work and are not tax-deductible.
-            </p>
           </div>
         </div>
       </section>
