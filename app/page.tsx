@@ -391,10 +391,24 @@ export default function HomePage() {
               <li><span><strong style={{ color: "var(--text)" }}>No account. No telemetry by default.</strong> Privacy is the architecture, not a settings toggle.</span></li>
             </ul>
             <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 28 }}>
-              <a href="mailto:anthony.castro@axiomzetainnovations.org?subject=Quadra-Seer%20Sovereign%20—%20beta%20interest" className="button-gold">
+              <a href="https://github.com/axiomzeta/quadra-seer-equalibra-sovereign" target="_blank" rel="noreferrer" className="button-gold">
+                Get Quadra-Seer on GitHub →
+              </a>
+              <a href="mailto:anthony.castro@axiomzetainnovations.org?subject=Quadra-Seer%20Sovereign%20—%20beta%20interest" className="button-ghost">
                 Join the sovereign beta →
               </a>
-              <Link href="#principles" className="button-ghost">Why sovereign?</Link>
+            </div>
+            <div style={{ marginTop: 26 }}>
+              <p style={{ fontWeight: 600, marginBottom: 10 }}>Support Sovereign open-source development</p>
+              <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+                <a href="https://buy.stripe.com/dRmeVfboI3oHgaW0GB18c0B" target="_blank" rel="noreferrer" className="button-ghost">Donate $10</a>
+                <a href="https://buy.stripe.com/5kQ5kF9gA3oH1g2b1f18c0C" target="_blank" rel="noreferrer" className="button-ghost">Donate $20</a>
+                <a href="https://buy.stripe.com/28E7sN8cw3oH2k6gFz18c0D" target="_blank" rel="noreferrer" className="button-ghost">Donate $30</a>
+                <a href="https://buy.stripe.com/eVq6oJ9gA8J12k64WR18c0E" target="_blank" rel="noreferrer" className="button-ghost">Custom amount</a>
+              </div>
+              <p style={{ color: "var(--muted-2)", fontSize: ".85rem", marginTop: 10 }}>
+                One-time contributions. Axiom Zeta Innovations is an LLC, not a 501(c)(3) — contributions are not tax-deductible.
+              </p>
             </div>
           </div>
           <div className="terminal" aria-label="Quadra-Seer Sovereign local session illustration">
