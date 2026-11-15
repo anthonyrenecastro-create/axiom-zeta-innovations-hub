@@ -493,7 +493,7 @@ export default function HomePage() {
               <li><span><strong style={{ color: "var(--text)" }}>Flagship:</strong> AI Change Radar — live at aichangeradar.com</span></li>
               <li><span><strong style={{ color: "var(--text)" }}>Sovereign line:</strong> Quadra-Seer Sovereign (local-first chatbot)</span></li>
               <li><span><strong style={{ color: "var(--text)" }}>Canonical product home:</strong> AI Change Radar at aichangeradar.com</span></li>
-              <li><span><strong style={{ color: "var(--text)" }}>Official LLC site:</strong> axiomzetainnovations.com for entity, verification, and contact</span></li>
+              <li><span><strong style={{ color: "var(--text)" }}>axiomzetainnovations.com:</strong> A Research Site for The Public</span></li>
             </ul>
           </div>
         </div>
