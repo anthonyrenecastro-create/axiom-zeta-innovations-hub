@@ -10,7 +10,7 @@ export default function Page() {
         <h1 style={{ fontSize: "2.6rem", margin: "12px 0" }}>Axiom Zeta Sentinel Solo</h1>
         <p className="sub" style={{ maxWidth: 760 }}>For individual builders - Developer edition</p>
         <div className="card" style={{ marginTop: 28 }}>
-          <span className="status live">Live gateway</span>
+          <span className="status dev">Coming Soon</span>
           <p style={{ marginTop: 16, fontSize: "1.05rem", lineHeight: 1.7 }}>The developer gateway for LLM and RAG drift prevention. Sentinel Solo learns a per-tenant baseline from your metric streams, then stabilizes every call and returns a drift score with a clear action: pass, clamp, retry, fallback-model, or human-review.</p>
           <p style={{ marginTop: 16 }}><strong style={{ color: "var(--text)" }}>Who it is for:</strong> Solo developers and small apps putting a first RAG or LLM feature into production.</p>
           <div className="price-row" style={{ marginTop: 20 }}>
@@ -29,7 +29,7 @@ export default function Page() {
           </ul>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 28 }}>
             <a href="https://github.com/axiomzeta/sentinel-solo" target="_blank" rel="noreferrer" className="button-gold">View on GitHub</a>
-            <a href="https://axiom-zeta-sentinel-solo.onrender.com" target="_blank" rel="noreferrer" className="button-primary">Open the live gateway GUI</a>
+            <a href="https://axiom-zeta-sentinel-solo.onrender.com" target="_blank" rel="noreferrer" className="button-primary">Open the gateway GUI</a>
             <Link href="/#sentinel" className="button-ghost">Compare all Sentinel tiers</Link>
           </div>
           <p style={{ color: "var(--muted-2)", fontSize: ".9rem", marginTop: 16 }}>

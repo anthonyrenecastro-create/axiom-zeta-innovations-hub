@@ -92,9 +92,9 @@ export default function HomePage() {
             </div>
             <div className="orbit-grid">
               <div className="orbit-card">
-                <span className="mini-tag teal">For AI builders — Live</span>
+                <span className="mini-tag teal">For AI builders — Coming Soon</span>
                 <h4>Axiom Zeta Sentinel</h4>
-                <p>Drift prevention for LLM &amp; RAG systems. Start with Solo or Teams — live now. Sovereign in preview.</p>
+                <p>Drift prevention for LLM &amp; RAG systems. Solo, Teams, and Sovereign — coming soon.</p>
               </div>
               <div className="orbit-card">
                 <span className="mini-tag gold">Premium action layer — in development</span>
@@ -134,7 +134,7 @@ export default function HomePage() {
               <a href={RADAR_URL} target="_blank" rel="noreferrer" className="card-cta">Go to aichangeradar.com →</a>
             </article>
             <article className="card">
-              <span className="status live">AI builders — Live</span>
+              <span className="status dev">AI builders — Coming Soon</span>
               <h3>“My LLM/RAG system drifts.”</h3>
               <p>Start with Sentinel. Solo is for individual builders, Teams for shared RAG services, and Sovereign for evaluated enterprise/sovereign deployments.</p>
               <Link href="#sentinel" className="card-cta">Explore Sentinel ↓</Link>
@@ -281,7 +281,7 @@ export default function HomePage() {
             <article className="card">
               <div className="card-icon" aria-hidden="true">🛡️</div>
               <div style={{ marginTop: 16 }}>
-                <span className="status live">Live — AI builders</span>
+                <span className="status dev">Coming Soon — AI builders</span>
               </div>
               <h3>Axiom Zeta Sentinel</h3>
               <p>
@@ -425,7 +425,7 @@ export default function HomePage() {
       <section className="section alt" id="sentinel">
         <div className="container">
           <div className="section-head">
-            <p className="kicker">Live — Axiom Zeta Sentinel</p>
+            <p className="kicker">Coming Soon — Axiom Zeta Sentinel</p>
             <h2>Sentinel: drift prevention for LLM &amp; RAG systems</h2>
             <p className="sub">
               Your models and data shift quietly — embeddings drift, retrieval scores slide,
@@ -437,7 +437,7 @@ export default function HomePage() {
           </div>
           <div className="grid-3">
             <article className="card">
-              <span className="status live">Live — Solo</span>
+              <span className="status dev">Coming Soon — Solo</span>
               <h3>Sentinel Solo</h3>
               <p>For individual builders. One gateway, baseline drift detection, full GUI playground.</p>
               <ul><li>Stabilize / feedback / baseline-reset API</li><li>Drift diagnostics &amp; telemetry</li><li>AGPL-3.0 open source — self-host, no paywall</li></ul>
@@ -445,7 +445,7 @@ export default function HomePage() {
               <a href="https://github.com/axiomzeta/sentinel-solo" target="_blank" rel="noreferrer" className="card-cta">Open source — GitHub →</a>
             </article>
             <article className="card">
-              <span className="status live">Live — Teams</span>
+              <span className="status dev">Coming Soon — Teams</span>
               <h3>Sentinel Teams</h3>
               <p>For teams running RAG in production. Orgs, workspaces, roles, and shared API keys.</p>
               <ul><li>Everything in Solo</li><li>Workspaces, members &amp; audit</li><li>Workspace analytics</li></ul>
@@ -453,7 +453,7 @@ export default function HomePage() {
               <a href="https://github.com/axiomzeta/sentinel-teams" target="_blank" rel="noreferrer" className="card-cta">Open source — GitHub →</a>
             </article>
             <article className="card">
-              <span className="status dev">MVP Preview — Sovereign</span>
+              <span className="status dev">Coming Soon — Sovereign</span>
               <h3>Sentinel Sovereign</h3>
               <p>Enterprise preview. OIDC, policy engine, HA state and operator controls, config-gated in MVP.</p>
               <ul><li>Everything in Teams</li><li>OIDC / policy / airgap controls</li><li>Annual invoicing on request</li></ul>
