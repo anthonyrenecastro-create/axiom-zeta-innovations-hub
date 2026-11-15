@@ -155,17 +155,17 @@ export default function HomePage() {
               <div className="price-row" aria-label="AI Change Radar plans">
                 <div className="price-mini">
                   <h4>Radar 5</h4>
-                  <p className="amount">Free</p>
+                  <p className="amount">$29/mo</p>
                   <p>Track up to 5 AI vendors. Perfect for a focused stack.</p>
                 </div>
                 <div className="price-mini featured">
                   <h4>Radar 15</h4>
-                  <p className="amount">Free</p>
+                  <p className="amount">$79/mo</p>
                   <p>Track up to 15 vendors. Most SMBs start here.</p>
                 </div>
                 <div className="price-mini">
                   <h4>Unlimited</h4>
-                  <p className="amount">Free</p>
+                  <p className="amount">$199/mo</p>
                   <p>Every vendor you run. Full-coverage radar.</p>
                 </div>
               </div>
@@ -257,7 +257,7 @@ export default function HomePage() {
               <ul>
                 <li>Product, pricing, security &amp; policy change monitoring</li>
                 <li>Severity-ranked briefs with sources and next steps</li>
-                <li>Free plans by stack size — Radar 5 / 15 / Unlimited</li>
+                <li>Priced by stack size — Radar 5 / 15 / Unlimited</li>
               </ul>
               <a href={RADAR_URL} target="_blank" rel="noreferrer" className="card-cta">
                 Visit aichangeradar.com →
@@ -340,8 +340,7 @@ export default function HomePage() {
               Your models and data shift quietly — embeddings drift, retrieval scores slide,
               outputs decay. Axiom Zeta Sentinel watches metric streams against a learned
               baseline and returns a bounded stabilized signal, a drift score, and a clear
-              action: pass, clamp, retry, fallback, or human review. Free and open source
-              under AGPL-3.0 — self-host the gateway and set your own API key.
+              action: pass, clamp, retry, fallback, or human review.
             </p>
           </div>
           <div className="grid-3">
@@ -349,9 +348,9 @@ export default function HomePage() {
               <span className="status dev">Coming Soon — Solo</span>
               <h3>Sentinel Solo</h3>
               <p>For individual builders. One gateway, baseline drift detection, full GUI playground.</p>
-              <ul><li>Stabilize / feedback / baseline-reset API</li><li>Drift diagnostics &amp; telemetry</li><li>AGPL-3.0 open source — self-host, no paywall</li></ul>
+              <ul><li>Stabilize / feedback / baseline-reset API</li><li>Drift diagnostics &amp; telemetry</li></ul>
               <Link href="/sentinel-solo" className="card-cta">Sentinel Solo product page →</Link>
-              <a href="https://github.com/axiomzeta/sentinel-solo" target="_blank" rel="noreferrer" className="card-cta">Open source — GitHub →</a>
+              <a href="https://github.com/axiomzeta/sentinel-solo" target="_blank" rel="noreferrer" className="card-cta">View on GitHub →</a>
             </article>
             <article className="card">
               <span className="status dev">Coming Soon — Teams</span>
@@ -359,7 +358,7 @@ export default function HomePage() {
               <p>For teams running RAG in production. Orgs, workspaces, roles, and shared API keys.</p>
               <ul><li>Everything in Solo</li><li>Workspaces, members &amp; audit</li><li>Workspace analytics</li></ul>
               <Link href="/sentinel-teams" className="card-cta">Sentinel Teams product page →</Link>
-              <a href="https://github.com/axiomzeta/sentinel-teams" target="_blank" rel="noreferrer" className="card-cta">Open source — GitHub →</a>
+              <a href="https://github.com/axiomzeta/sentinel-teams" target="_blank" rel="noreferrer" className="card-cta">View on GitHub →</a>
             </article>
             <article className="card">
               <span className="status dev">Coming Soon — Sovereign</span>
@@ -367,10 +366,10 @@ export default function HomePage() {
               <p>Enterprise preview. OIDC, policy engine, HA state and operator controls, config-gated in MVP.</p>
               <ul><li>Everything in Teams</li><li>OIDC / policy / airgap controls</li><li>Annual invoicing on request</li></ul>
               <Link href="/sentinel-sovereign" className="card-cta">Sentinel Sovereign product page →</Link>
-              <a href="https://github.com/axiomzeta/sentinel-sovereign" target="_blank" rel="noreferrer" className="card-cta">Open source — GitHub →</a>
+              <a href="https://github.com/axiomzeta/sentinel-sovereign" target="_blank" rel="noreferrer" className="card-cta">View on GitHub →</a>
             </article>
           </div>
-          <p style={{color:"var(--muted-2)",fontSize:".9rem",marginTop:16}}>Sentinel is the developer-reliability lane on this hub. All three tiers are free and open source under AGPL-3.0 — run the gateway yourself with your own API key. For evaluated Sovereign or enterprise deployments, start at the official LLC site: <a href="https://axiomzetainnovations.com" target="_blank" rel="noreferrer" style={{ color: "var(--accent)", fontWeight: 600 }}>axiomzetainnovations.com</a>.</p>
+          <p style={{color:"var(--muted-2)",fontSize:".9rem",marginTop:16}}>Sentinel is the developer-reliability lane on this hub. For evaluated Sovereign or enterprise deployments, start at the official LLC site: <a href="https://axiomzetainnovations.com" target="_blank" rel="noreferrer" style={{ color: "var(--accent)", fontWeight: 600 }}>axiomzetainnovations.com</a>.</p>
         </div>
       </section>
 

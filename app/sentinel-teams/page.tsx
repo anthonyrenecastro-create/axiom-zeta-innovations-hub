@@ -16,8 +16,8 @@ export default function Page() {
           <div className="price-row" style={{ marginTop: 20 }}>
             <div className="price-mini featured">
               <h4>Sentinel Teams</h4>
-              <p className="amount">Open source</p>
-              <p>AGPL-3.0 licensed. No paywall — self-host the gateway and set your own API key.</p>
+              <p className="amount">Coming Soon</p>
+              <p>In development — not yet released.</p>
             </div>
           </div>
           <ul className="ticks">
@@ -25,7 +25,6 @@ export default function Page() {
             <li><span>Organizations, workspaces, and role-based access</span></li>
             <li><span>Workspace API keys shown once at creation</span></li>
             <li><span>Audit log and workspace analytics</span></li>
-            <li><span>AGPL-3.0 — free to run, modify, and share</span></li>
           </ul>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 28 }}>
             <a href="https://github.com/axiomzeta/sentinel-teams" target="_blank" rel="noreferrer" className="button-gold">View on GitHub</a>
